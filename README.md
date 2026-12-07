@@ -1,9 +1,14 @@
-# Searcher 2026 releases
+# Searcher 2026
 
-Installers for Searcher 2026. The installed app checks this repo and updates itself.
+## [⬇ Download Searcher 2026](https://github.com/BradleyWetzel/Searcher2026-releases/releases/latest/download/Searcher-2026-Setup.exe)
 
-To install on a new PC: open the latest release below and download `Searcher-2026-Setup-<version#>.exe`.
+Click the link above to download the newest version, then open the downloaded file to install.
 
 If Windows says "Windows protected your PC", click **More info**, then **Run anyway**.
 
+Once installed, Searcher 2026 updates itself: when a new version is ready it asks to restart.
+
+---
+
+Installers for Searcher 2026. All versions are listed under [Releases](https://github.com/BradleyWetzel/Searcher2026-releases/releases).
 This repo holds installers only: no source code and no client data.
